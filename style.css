@@ -1,0 +1,23 @@
+body {
+    background: linear-gradient(-45deg, rgb(211, 150, 160), rgb(251, 32, 32), skyblue, rgb(61, 244, 61));
+    background-size: 400% 400%;
+    animation: gradient 15s ease infinite;
+  }
+
+@keyframes gradient{
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%; 
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+#doraemon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% ,-50%);
+}
